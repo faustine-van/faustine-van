@@ -16,7 +16,7 @@ Most of what I build starts from something I find frustrating or inefficient in 
 
 I’m a software engineer who builds and ships products. I work across the stack, from APIs to user interfaces, and focus on making things simple and useful.
 
-- Currently building **[Household Credit Tracker](https://github.com/faustine-van/credit-tracker)** — a full-stack budgeting app with real-time sync and admin dashboards
+- Currently building **[Household Credit Tracker](https://github.com/faustine-van/credit-tracker)** - a full-stack budgeting app with real-time sync and admin dashboards
 - Writing on **[my blog](https://faustinemuhayemariya44.hashnode.dev/)** about what I'm learning and building
 - **faustinemuhayemariya44@gmail.com**
 
